@@ -1,0 +1,542 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Oferta Pro | Oficial</title>
+    
+    <!-- Favicon Oficial -->
+    <link rel="icon" type="image/png" href="https://blogger.googleusercontent.com/img/a/AVvXsEgDQQ6okq1OnnU7KnHZojdxspnkGXWNxnP2wQuqm9HXFyoJWyD1SS5IunNIm70k9EnzrqDdFk25sQe54mbdaELZ1-2YWq9DTlh-jSNlsBNansGLl8XRUk1zmQ0-GpjZVNCPRyzrfZTOrYimiDgtKVSsnxy_rflG2Hm0XdTWdYQsSur78sFp8dETJpbcoAM">
+
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <style>
+        :root {
+            --primary-electric: #0071e3;
+            --primary-cyan: #00d2ff;
+            --accent-magenta: #ff00ff;
+            --bg-deep-purple: #0a0a1a;
+            --bg-surface: rgba(255, 255, 255, 0.03);
+            --bg-glass: rgba(10, 10, 26, 0.8);
+            --text-main: #ffffff;
+            --text-muted: #94a3b8;
+            --border-glass: rgba(255, 255, 255, 0.1);
+            --radius-lg: 24px;
+            --radius-md: 16px;
+            --transition: all 0.4s cubic-bezier(0.23, 1, 0.32, 1);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Inter', sans-serif;
+            -webkit-tap-highlight-color: transparent;
+        }
+
+        body {
+            background-color: var(--bg-deep-purple);
+            background-image: 
+                radial-gradient(circle at 0% 0%, rgba(0, 113, 227, 0.15) 0%, transparent 40%),
+                radial-gradient(circle at 100% 100%, rgba(255, 0, 255, 0.1) 0%, transparent 40%);
+            background-attachment: fixed;
+            color: var(--text-main);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        header {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            z-index: 1000;
+            background: var(--bg-glass);
+            backdrop-filter: blur(15px);
+            -webkit-backdrop-filter: blur(15px);
+            border-bottom: 1px solid var(--border-glass);
+            transition: var(--transition);
+        }
+
+        .header-container {
+            max-width: 1300px;
+            margin: 0 auto;
+            padding: 0.8rem 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo-wrapper {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            text-decoration: none;
+            transition: var(--transition);
+        }
+
+        .logo-official {
+            height: 38px;
+            width: auto;
+            filter: drop-shadow(0 0 5px rgba(0, 210, 255, 0.3));
+        }
+
+        .brand-name {
+            font-weight: 900;
+            font-size: 1.4rem;
+            letter-spacing: -1px;
+            color: var(--text-main);
+            text-transform: uppercase;
+        }
+
+        .brand-name span {
+            background: linear-gradient(135deg, var(--primary-cyan), var(--accent-magenta));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .btn-header-cta {
+            background: linear-gradient(135deg, var(--primary-electric), var(--primary-cyan));
+            color: white;
+            padding: 10px 22px;
+            border-radius: 50px;
+            font-size: 0.85rem;
+            font-weight: 700;
+            text-decoration: none;
+            box-shadow: 0 4px 15px rgba(0, 113, 227, 0.4);
+            transition: var(--transition);
+        }
+
+        .hero {
+            position: relative;
+            padding: 140px 2rem 100px;
+            text-align: center;
+            overflow: hidden;
+        }
+
+        .hero-banner-container {
+            position: relative;
+            max-width: 1100px;
+            margin: 0 auto 40px;
+            border-radius: var(--radius-lg);
+            overflow: hidden;
+            box-shadow: 0 20px 50px rgba(0,0,0,0.5);
+            border: 1px solid var(--border-glass);
+            animation: heroReveal 1.2s ease-out;
+        }
+
+        .hero-banner-img {
+            width: 100%;
+            height: auto;
+            display: block;
+            object-fit: cover;
+        }
+
+        .hero-banner-container::after {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(to bottom, transparent 60%, var(--bg-deep-purple));
+        }
+
+        @keyframes heroReveal {
+            from { opacity: 0; transform: translateY(30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .hero-content h1 {
+            font-size: clamp(2rem, 8vw, 3.8rem);
+            font-weight: 900;
+            line-height: 1.1;
+            letter-spacing: -2px;
+            margin-bottom: 1rem;
+            background: linear-gradient(to right, #fff, var(--text-muted));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .hero-content p {
+            font-size: 1.15rem;
+            color: var(--text-muted);
+            max-width: 650px;
+            margin: 0 auto 2.5rem;
+        }
+
+        .products-section {
+            padding: 80px 2rem;
+            position: relative;
+        }
+
+        .glass-card {
+            background: var(--bg-surface);
+            backdrop-filter: blur(10px);
+            border: 1px solid var(--border-glass);
+            border-radius: var(--radius-lg);
+            overflow: hidden;
+            max-width: 1100px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 1.1fr 0.9fr;
+            transition: var(--transition);
+        }
+
+        .product-visual {
+            background: linear-gradient(135deg, #0a0a20, #000);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            min-height: 520px;
+            overflow: hidden;
+        }
+
+        .product-video {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            opacity: 0.9;
+        }
+
+        .product-info {
+            padding: 50px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .product-badge {
+            background: rgba(0, 210, 255, 0.1);
+            color: var(--primary-cyan);
+            padding: 6px 14px;
+            border-radius: 50px;
+            font-size: 0.75rem;
+            font-weight: 800;
+            width: fit-content;
+            margin-bottom: 15px;
+            border: 1px solid rgba(0, 210, 255, 0.2);
+            text-transform: uppercase;
+        }
+
+        .price-container {
+            margin-top: 30px;
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        .coupon-box {
+            background: rgba(0, 210, 255, 0.05);
+            border: 1px dashed var(--primary-cyan);
+            padding: 15px;
+            border-radius: var(--radius-md);
+            margin-bottom: 10px;
+            position: relative;
+            overflow: hidden;
+            cursor: pointer;
+            transition: var(--transition);
+        }
+
+        .coupon-box:hover {
+            background: rgba(0, 210, 255, 0.1);
+        }
+
+        .coupon-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 5px;
+        }
+
+        .coupon-title {
+            font-size: 0.75rem;
+            font-weight: 700;
+            color: var(--primary-cyan);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .coupon-code {
+            font-size: 1.2rem;
+            font-weight: 900;
+            color: #fff;
+            letter-spacing: 2px;
+        }
+
+        .coupon-hint {
+            font-size: 0.7rem;
+            color: var(--text-muted);
+        }
+
+        .btn-purchase-standard {
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid var(--border-glass);
+            color: white;
+            padding: 14px 20px;
+            border-radius: 14px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 0.95rem;
+            text-align: center;
+            transition: var(--transition);
+        }
+
+        .btn-purchase-standard:hover {
+            background: rgba(255, 255, 255, 0.1);
+        }
+
+        .btn-purchase-premium {
+            background: linear-gradient(135deg, var(--primary-electric), var(--primary-cyan));
+            color: white;
+            padding: 18px 25px;
+            border-radius: 16px;
+            text-decoration: none;
+            font-weight: 800;
+            font-size: 1.1rem;
+            text-align: center;
+            transition: var(--transition);
+            position: relative;
+            box-shadow: 0 10px 30px rgba(0, 113, 227, 0.3);
+            display: flex;
+            flex-direction: column;
+            gap: 2px;
+        }
+
+        .btn-purchase-premium:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 15px 40px rgba(0, 113, 227, 0.5);
+            filter: brightness(1.1);
+        }
+
+        .btn-purchase-premium .offer-label {
+            font-size: 0.65rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            opacity: 0.9;
+        }
+
+        .glow-pulse {
+            animation: glowPulse 2s infinite;
+        }
+
+        @keyframes glowPulse {
+            0% { box-shadow: 0 0 0 0 rgba(0, 210, 255, 0.4); }
+            70% { box-shadow: 0 0 0 15px rgba(0, 210, 255, 0); }
+            100% { box-shadow: 0 0 0 0 rgba(0, 210, 255, 0); }
+        }
+
+        .future-grid {
+            max-width: 1100px;
+            margin: 40px auto 0;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+        }
+
+        .slot-card {
+            background: rgba(255, 255, 255, 0.02);
+            border: 1px dashed var(--border-glass);
+            border-radius: var(--radius-md);
+            padding: 30px;
+            text-align: center;
+            opacity: 0.3;
+        }
+
+        .flow-section {
+            padding: 100px 2rem;
+            text-align: center;
+        }
+
+        .flow-grid {
+            max-width: 1100px;
+            margin: 60px auto 0;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 30px;
+        }
+
+        .flow-card {
+            background: var(--bg-surface);
+            border: 1px solid var(--border-glass);
+            padding: 40px 20px;
+            border-radius: var(--radius-md);
+        }
+
+        footer {
+            padding: 80px 2rem 40px;
+            border-top: 1px solid var(--border-glass);
+            text-align: center;
+        }
+
+        @media (max-width: 968px) {
+            .glass-card { grid-template-columns: 1fr; border-radius: var(--radius-md); }
+            .product-visual { min-height: 400px; }
+            .product-info { padding: 40px 25px; }
+            .hero { padding: 120px 1rem 60px; }
+            .brand-name { font-size: 1.2rem; }
+            .btn-header-cta { font-size: 0.75rem; padding: 8px 16px; }
+        }
+
+        #copy-toast {
+            position: fixed;
+            bottom: 30px;
+            left: 50%;
+            transform: translateX(-50%) translateY(100px);
+            background: var(--primary-cyan);
+            color: #000;
+            padding: 12px 24px;
+            border-radius: 50px;
+            font-weight: 800;
+            font-size: 0.9rem;
+            z-index: 3000;
+            transition: transform 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            box-shadow: 0 10px 30px rgba(0, 210, 255, 0.4);
+        }
+
+        #copy-toast.show {
+            transform: translateX(-50%) translateY(0);
+        }
+    </style>
+</head>
+<body>
+
+    <div id="copy-toast">Cupom Copiado!</div>
+
+    <header id="header">
+        <div class="header-container">
+            <a href="#top" class="logo-wrapper">
+                <img src="https://blogger.googleusercontent.com/img/a/AVvXsEgDQQ6okq1OnnU7KnHZojdxspnkGXWNxnP2wQuqm9HXFyoJWyD1SS5IunNIm70k9EnzrqDdFk25sQe54mbdaELZ1-2YWq9DTlh-jSNlsBNansGLl8XRUk1zmQ0-GpjZVNCPRyzrfZTOrYimiDgtKVSsnxy_rflG2Hm0XdTWdYQsSur78sFp8dETJpbcoAM" alt="Oferta Pro Logo" class="logo-official">
+                <span class="brand-name">Oferta <span>Pro</span></span>
+            </a>
+            <a href="https://www.youtube.com/@Oferta.Pro.melhores.produtos/shorts" target="_blank" class="btn-header-cta">Canal Oficial</a>
+        </div>
+    </header>
+
+    <main id="top">
+        <section class="hero">
+            <div class="hero-content">
+                <div class="hero-banner-container">
+                    <img src="https://blogger.googleusercontent.com/img/a/AVvXsEhRKqESYPGqn00D2xmUXCnHwP89n7ajHkDf8K5HauCWl-Vn4eyLfKKkvP7gFi_ENbalTLTwo_4mBfcrko01oElKll0ffn5jpnwbq4linSX5RCGfxWjxTLJ7QC-1bBOfD8i5roYrPwS-2qjLaRs7tNShWDkhonxi2F9lkkqZenqBwADyo9bdwusBDcED85g=w640-h358" alt="Oferta Pro Banner" class="hero-banner-img">
+                </div>
+                <h1>A curadoria oficial<br>da tecnologia.</h1>
+                <p>Onde as melhores ofertas encontram quem entende de verdade. Produtos selecionados, testados e aprovados pelo canal.</p>
+                <a href="#vitrine" class="btn-purchase-premium" style="display: inline-flex; width: fit-content; margin: 0 auto;">Explorar Vitrine</a>
+            </div>
+        </section>
+
+        <section class="products-section" id="vitrine">
+            <div class="glass-card">
+                <div class="product-visual">
+                    <video class="product-video" src="https://logzz-s3.s3.us-east-2.amazonaws.com/uploads/files/products/20260422-152400pro755jw.mp4" autoplay muted loop playsinline></video>
+                </div>
+                <div class="product-info">
+                    <div class="product-badge">
+                        <i data-lucide="sparkles" size="14"></i> Seleção de Inauguração
+                    </div>
+                    <h2 style="font-size: 2.2rem; margin-bottom: 10px; letter-spacing: -1px; line-height: 1.1;">DEPILADOR CORPORAL</h2>
+                    <p style="font-size: 0.95rem; color: var(--text-muted); margin-bottom: 20px;">Higiene moderna com precisão absoluta. Proteção avançada para a pele e total praticidade na sua rotina.</p>
+                    
+                    <!-- Sistema de Cupom -->
+                    <div class="coupon-box" onclick="copyCoupon()">
+                        <div class="coupon-header">
+                            <span class="coupon-title">Cupom de Inauguração</span>
+                            <i data-lucide="copy" size="14" color="var(--primary-cyan)"></i>
+                        </div>
+                        <div class="coupon-code" id="coupon-code-text">Oferta10</div>
+                        <div class="coupon-hint">Primeiras 100 utilizações • Clique para copiar</div>
+                    </div>
+
+                    <!-- Botões de Compra -->
+                    <div class="price-container">
+                        <a href="https://app.coinzz.com.br/checkout/com-cupom-promocional-0" target="_blank" class="btn-purchase-premium glow-pulse">
+                            <span class="offer-label">Oferta Limitada</span>
+                            <span>Garantir por R$ 59,90</span>
+                        </a>
+                        <a href="https://app.coinzz.com.br/checkout/1-unidade-txin4-0" target="_blank" class="btn-purchase-standard">
+                            Garantir por R$ 69,90
+                        </a>
+                    </div>
+
+                    <div style="margin-top: 25px; display: flex; gap: 10px; flex-wrap: wrap;">
+                        <span style="font-size: 0.65rem; color: var(--text-muted); display: flex; align-items: center; gap: 4px;">
+                            <i data-lucide="shield" size="12"></i> Compra 100% Segura
+                        </span>
+                        <span style="font-size: 0.65rem; color: var(--accent-magenta); font-weight: 700; display: flex; align-items: center; gap: 4px;">
+                            <i data-lucide="timer" size="12"></i> Enquanto disponível
+                        </span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="future-grid">
+                <div class="slot-card"><p style="font-size: 0.8rem;">Em breve...</p></div>
+                <div class="slot-card"><p style="font-size: 0.8rem;">Novas seleções chegando</p></div>
+            </div>
+        </section>
+
+        <section class="flow-section">
+            <h2 style="font-size: 2rem; margin-bottom: 40px;">Como funciona o Oferta Pro</h2>
+            <div class="flow-grid">
+                <div class="flow-card">
+                    <i data-lucide="youtube" color="var(--accent-magenta)" size="32" style="margin-bottom: 15px;"></i>
+                    <h4 style="font-size: 0.9rem;">1. Veja no Canal</h4>
+                    <p style="font-size: 0.8rem; color: var(--text-muted);">Assista aos detalhes e testes reais no YouTube.</p>
+                </div>
+                <div class="flow-card">
+                    <i data-lucide="shopping-cart" color="var(--primary-cyan)" size="32" style="margin-bottom: 15px;"></i>
+                    <h4 style="font-size: 0.9rem;">2. Escolha a Oferta</h4>
+                    <p style="font-size: 0.8rem; color: var(--text-muted);">Escolha entre o preço padrão ou a oferta de inauguração.</p>
+                </div>
+                <div class="flow-card">
+                    <i data-lucide="package" color="var(--primary-electric)" size="32" style="margin-bottom: 15px;"></i>
+                    <h4 style="font-size: 0.9rem;">3. Pague na Entrega</h4>
+                    <p style="font-size: 0.8rem; color: var(--text-muted);">Receba o produto e realize o pagamento com total segurança.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="logo-wrapper" style="justify-content: center; margin-bottom: 20px;">
+            <img src="https://blogger.googleusercontent.com/img/a/AVvXsEgDQQ6okq1OnnU7KnHZojdxspnkGXWNxnP2wQuqm9HXFyoJWyD1SS5IunNIm70k9EnzrqDdFk25sQe54mbdaELZ1-2YWq9DTlh-jSNlsBNansGLl8XRUk1zmQ0-GpjZVNCPRyzrfZTOrYimiDgtKVSsnxy_rflG2Hm0XdTWdYQsSur78sFp8dETJpbcoAM" alt="Oferta Pro" style="height: 28px;">
+            <span class="brand-name" style="font-size: 1rem;">Oferta <span>Pro</span></span>
+        </div>
+        <p style="font-size: 0.7rem; color: var(--text-muted);">&copy; 2024 Oferta Pro. Curadoria de Tecnologia Oficial.</p>
+    </footer>
+
+    <script>
+        lucide.createIcons();
+
+        // Função para copiar o cupom
+        function copyCoupon() {
+            const couponText = "Oferta10";
+            const dummy = document.createElement("input");
+            document.body.appendChild(dummy);
+            dummy.value = couponText;
+            dummy.select();
+            document.execCommand("copy");
+            document.body.removeChild(dummy);
+
+            const toast = document.getElementById('copy-toast');
+            toast.classList.add('show');
+            setTimeout(() => { toast.classList.remove('show'); }, 2500);
+        }
+
+        // Efeito do Header no scroll
+        window.addEventListener('scroll', () => {
+            const header = document.getElementById('header');
+            if (window.scrollY > 60) {
+                header.style.background = 'rgba(10, 10, 26, 0.98)';
+                header.style.boxShadow = '0 10px 30px rgba(0,0,0,0.3)';
+            } else {
+                header.style.background = 'var(--bg-glass)';
+                header.style.boxShadow = 'none';
+            }
+        });
+    </script>
+</body>
+</html>
